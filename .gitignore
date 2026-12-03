@@ -1,0 +1,16 @@
+# Never commit keys, passwords or seed phrases.
+*.key
+*.pem
+*.priv
+*pw*.txt
+*password*
+*passphrase*
+*mnemonic*
+*seed*
+gnokey-home/
+keys/
+private-keys/
+.env
+.env.*
+# local logs from deploy/demo runs (may contain tx output)
+*.log

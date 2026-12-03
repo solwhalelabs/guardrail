@@ -43,7 +43,7 @@ Guardrail does not hold or move coins. It is the shared, inspectable rulebook th
 **Repo and demo.**
 
 - Public repository: https://github.com/solwhalelabs/guardrail
-- Demo video: media/guardrail-demo.mp4. YouTube link: TBD
+- Demo video: https://youtu.be/oFmeBs2G8Cs
 
 **Honest limits.**
 

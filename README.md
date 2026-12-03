@@ -9,7 +9,7 @@ Built by **SolWhale Labs** for the DoraHacks *Gnome Tavern* hackathon. Testnet o
 - **Dry-run example (100 against the 90 left in the window → refused):** https://onyx.testnets.gno.land/r/g15j97euunvdrgyv9klk4jjv3h0x8n9kzcqsmxr9/guardrail2:p/1?to=g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5&amount=100
 - **Package source on chain:** https://onyx.testnets.gno.land/p/g15j97euunvdrgyv9klk4jjv3h0x8n9kzcqsmxr9/guardrail2
 - **Code:** https://github.com/solwhalelabs/guardrail
-- **Demo video:** [media/guardrail-demo.mp4](media/guardrail-demo.mp4). YouTube link: TBD
+- **Demo video:** [media/guardrail-demo.mp4](media/guardrail-demo.mp4). YouTube link: https://youtu.be/oFmeBs2G8Cs
 
 
 > The current deployment is **`guardrail2`**. Gno package paths are immutable, so the wording-fixed code went to a new path. The first deployment, `gno.land/r/g15j97euunvdrgyv9klk4jjv3h0x8n9kzcqsmxr9/guardrail`, is still on chain and is no longer updated.
